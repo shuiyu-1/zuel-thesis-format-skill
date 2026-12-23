@@ -28,21 +28,47 @@ skills/
 
 ## 安装方法
 
-### 1. Antigravity 本地安装
-将 `skills/zuel-thesis-format` 文件夹复制到全局 Skills 目录：
-- **Windows**：`%USERPROFILE%\.gemini\config\skills\zuel-thesis-format`
-- **macOS / Linux**：`~/.gemini/config/skills/zuel-thesis-format`
+### 方式一：让 AI 帮你自动安装（推荐，复制即用）
 
-### 2. Codex 本地安装
-将 `skills/zuel-thesis-format` 文件夹复制到 Codex Skills 目录：
-- **Windows**：`%USERPROFILE%\.codex\skills\zuel-thesis-format`
-- **macOS / Linux**：`~/.codex/skills/zuel-thesis-format`
+#### 1. 通用 AI 助手（Antigravity / Claude Code / Cursor / Windsurf 等）
+直接将下面这段话复制发送给你正在使用的 AI 助手，它会自动下载仓库并安装到当前工具对应的本地 Skills 目录：
 
-或在 Codex 对话中直接安装：
 ```text
-请使用 $skill-installer 从 https://github.com/shuiyu-1/zuel-thesis-format-skill 安装：
+请帮我从 GitHub 仓库 https://github.com/shuiyu-1/zuel-thesis-format-skill 安装名为 zuel-thesis-format 的 Skill：
+1. 获取该仓库中 `skills/zuel-thesis-format/` 下的全部文件（必须完整保留 `SKILL.md`、`agents/`、`references/` 和 `scripts/` 目录）；
+2. 自动安装到你当前工具对应的全局 Skills 目录（例如：Antigravity 为 `~/.gemini/config/skills/zuel-thesis-format`，Claude Code 为 `~/.claude/skills/zuel-thesis-format`，Codex 为 `~/.codex/skills/zuel-thesis-format`；如果你有其他默认 Skills 目录，请先告诉我路径并安装到对应位置）；
+3. 安装完成后，检查 `SKILL.md` 和 `scripts/check_text_compliance.py` 是否完整可用，并告诉我下一轮对话如何调用。
+```
+
+#### 2. Codex 专用一键安装
+直接把下面这段话复制发给 Codex：
+
+```text
+请使用 $skill-installer 从 https://github.com/shuiyu-1/zuel-thesis-format-skill 安装以下 Skill：
 skills/zuel-thesis-format
 ```
+
+#### 3. 普通网页版 AI（ChatGPT / Kimi / DeepSeek / 豆包等，不支持本地安装）
+点击本页右上角 **Code → Download ZIP** 下载并解压，将 `skills/zuel-thesis-format/SKILL.md` 和 `references/` 下的 4 个 `.md` 文件作为附件发给 AI，并复制发送下面这段话：
+
+```text
+我上传了《中南财经政法大学本科生毕业论文（设计）撰写基本规范（2022年6月修订）》的 Skill 规则文件（SKILL.md 及 references 参考文档）。请你在接下来的对话中严格按照这些文件里的规范帮我审查、修改或排版论文；凡是遇到信息缺失、规范与示例不一致、标题层级映射不明或任何拿不准的地方，必须先停下来列出问题和建议向我确认，不要自行猜测或一口气改完。
+```
+
+---
+
+### 方式二：手动安装
+
+下载本仓库后，将 `skills/zuel-thesis-format` 整个文件夹（**务必保留其中的 `SKILL.md`、`agents/`、`references/`、`scripts/`**）复制到你所用工具的 Skills 目录中：
+
+| 工具 | Windows 默认目录 | macOS / Linux 默认目录 |
+| :--- | :--- | :--- |
+| **Antigravity** | `%USERPROFILE%\.gemini\config\skills\zuel-thesis-format` | `~/.gemini/config/skills/zuel-thesis-format` |
+| **Codex** | `%USERPROFILE%\.codex\skills\zuel-thesis-format` | `~/.codex/skills/zuel-thesis-format` |
+| **Claude Code** | `%USERPROFILE%\.claude\skills\zuel-thesis-format` | `~/.claude/skills/zuel-thesis-format` |
+| **仅限单个项目** | `<项目根目录>\.agents\skills\zuel-thesis-format` | `<项目根目录>/.agents/skills/zuel-thesis-format` |
+
+> 安装完成后，新建一轮对话即可自动识别并调用 `zuel-thesis-format`。
 
 ## 使用示例
 
