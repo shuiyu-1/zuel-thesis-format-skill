@@ -92,3 +92,8 @@ python skills/zuel-thesis-format/scripts/check_text_compliance.py path/to/your_t
 
 - 本 Skill 依据 2022 年 6 月修订版学校基本规范整理；各学院若另有补充细则（如特定学科引注体例），请以所在学院与指导教师最新通知为准。
 - 规范正文与附件示例存在少量细微出入（如摘要/目录页脚独立起序、外文署名姓与名连写等），本 Skill 已在参考文档中明确标注并提示以规范正文条款为准。
+
+## 贡献者
+
+- **[@shuiyu-1](https://github.com/shuiyu-1)**：项目发起人，提供中南财经政法大学 2022 版官方规范、交互护栏设计与实测验收。
+- **Antigravity（Google DeepMind）**：AI 协作贡献，负责规范条款梳理、Skill 结构编写、假标题与格式合规体检脚本实现及文档维护。
